@@ -1,40 +1,20 @@
 .header {
+  padding: 2px 0;
   margin-top: 20px;
-}
-.container {
 }
 .header-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  /* gap: 20px; */
-}
-.header-logo {
-}
-.header-logo-img {
 }
 .header-menu {
   display: none;
 }
-.header-menu-list {
-}
-.header-menu-item {
-}
-.header-menu-link {
-}
 .header-address {
   display: none;
 }
-.header-address-link {
-}
 .header-social-list {
   display: none;
-}
-.header-social-item {
-}
-.header-social-link {
-}
-.header-social-img {
 }
 .header-burger {
   line-height: 0;
@@ -62,10 +42,14 @@
     align-items: center;
     border: 1px solid rgba(252, 249, 249, 0.1);
     border-radius: 15px;
-    padding: 8px;
-    width: 44px;
-    height: 44px;
     background: rgba(252, 249, 249, 0.1);
+  }
+  .header-social-img {
+    padding: 8px;
+  }
+  .social-facebook-img {
+    padding-left: 18px;
+    padding-right: 18px;
   }
 }
 
@@ -79,11 +63,17 @@
     align-items: center;
     gap: 25px;
     margin-left: 60px;
-    /* margin-right: auto; */
   }
   .header-menu-item {
     font-size: 14px;
     text-transform: uppercase;
+  }
+  .header-menu-link {
+    transition: color 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .header-menu-link:hover,
+  .header-menu-link:focus-visible {
+    color: #ecd979;
   }
   .header-address {
     display: block;
@@ -91,18 +81,31 @@
     margin-right: 20px;
   }
   .header-address-link {
+    display: inline-block;
     font-size: 14px;
     line-height: 143%;
     font-style: normal;
     border: 1px solid rgba(252, 249, 249, 0.1);
     border-radius: 15px;
     padding: 14px 28px;
-    width: 193px;
+    min-width: 193px;
     height: 48px;
+    transition: border-color 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .header-address-link:hover,
+  .header-address-link:focus-visible {
+    border-color: #ecd979;
   }
   .header-social-list {
     margin-left: 0;
     margin-right: 0;
+  }
+  .header-social-item {
+    transition: border-color 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .header-social-item:hover,
+  .header-social-img:focus-visible {
+    border-color: #ecd979;
   }
   .header-burger {
     display: none;

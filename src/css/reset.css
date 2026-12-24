@@ -19,11 +19,13 @@ ul {
 }
 
 a {
+  line-height: 0;
   color: inherit;
   text-decoration: none;
 }
 
 button {
+  line-height: 0;
   cursor: pointer;
 }
 
