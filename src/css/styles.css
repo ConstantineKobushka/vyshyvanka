@@ -5,7 +5,7 @@
 @import url("./base.css");
 
 /* Library styles */
-/* @import url("swiper/css/bundle"); */
+@import url("swiper/css/bundle");
 
 /* Layout styles */
 @import url("./header.css");
