@@ -1,6 +1,6 @@
 import Swiper from 'swiper/bundle';
 
-const swiper = new Swiper('.banner-swiper', {
+const bannerSwiper = new Swiper('.banner-swiper', {
   loop: true,
   mousewheel: false,
   effect: 'cube',

@@ -1,6 +1,6 @@
 import Swiper from 'swiper/bundle';
 
-const swiper = new Swiper('.hero-swiper', {
+const heroSwiper = new Swiper('.hero-swiper', {
   loop: true,
   mousewheel: false,
   effect: 'cube',
