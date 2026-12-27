@@ -29,6 +29,10 @@ body {
   margin-bottom: 40px;
 }
 
+.accent-color {
+  color: #ecd979;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
