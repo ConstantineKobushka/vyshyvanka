@@ -2,6 +2,7 @@ import Swiper from 'swiper/bundle';
 
 const heroSwiper = new Swiper('.hero-swiper', {
   loop: true,
+  speed: 1000,
   mousewheel: false,
   effect: 'cube',
   grabCursor: true,

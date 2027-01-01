@@ -2,9 +2,10 @@ import Swiper from 'swiper/bundle';
 
 const aboutSwiper = new Swiper('.about-swiper', {
   loop: true,
+  speed: 1000,
   mousewheel: false,
-  effect: 'cube',
   grabCursor: true,
+  effect: 'cube',
   cubeEffect: {
     shadow: false,
     slideShadows: true,

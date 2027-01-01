@@ -2,6 +2,7 @@ import Swiper from 'swiper/bundle';
 
 const orderSwiper = new Swiper('.order-swiper', {
   loop: true,
+  speed: 1000,
   mousewheel: false,
   effect: 'cube',
   grabCursor: true,
