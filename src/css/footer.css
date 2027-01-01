@@ -10,17 +10,12 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 25px;
+  gap: 25px 40px;
   margin-bottom: 40px;
 }
 .footer-menu-item {
   font-size: 14px;
   text-transform: uppercase;
-}
-
-.footer-menu-item:nth-child(2) {
-  margin-left: auto;
-  margin-right: -16px;
 }
 .footer-menu-link {
 }
@@ -31,25 +26,13 @@
 }
 
 @media only screen and (min-width: 375px) {
-  .footer-menu-item:nth-child(2) {
-    margin-left: auto;
-    margin-right: 38px;
-  }
   .footer-title {
     font-size: 44px;
   }
 }
 
-@media only screen and (min-width: 425px) {
-  .footer-menu-item:nth-child(2) {
-    margin-left: auto;
-    margin-right: 88px;
-  }
-}
-
 @media only screen and (min-width: 768px) {
   .footer-menu-list {
-    gap: 25px 40px;
     margin-bottom: 80px;
   }
   .footer-menu-item:nth-child(2) {
