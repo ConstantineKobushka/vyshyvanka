@@ -93,6 +93,12 @@
 }
 
 @media only screen and (min-width: 768px) {
+  .collection {
+    background-image: url("../assets/images/collection/collection-bg@1x.png");
+    background-repeat: no-repeat;
+    background-size: 338px 300px;
+    background-position: left -250px top 270px;
+  }
   .collection-list {
     flex-wrap: wrap;
     gap: 20px;
@@ -117,7 +123,16 @@
   }
 }
 
+@media (min-resolution: 192dpi) and (min-width: 768px) {
+  .collection {
+    background-image: url("../assets/images/collection/collection-bg@2x.png");
+  }
+}
+
 @media only screen and (min-width: 1280px) {
+  .collection {
+    background-position: left -169px top 315px;
+  }
   .collection-list {
     row-gap: 40px;
   }

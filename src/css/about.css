@@ -1,3 +1,9 @@
+.about {
+  background-image: url("../assets/images/about/about-mobile-bg@1x.png");
+  background-repeat: no-repeat;
+  background-size: 459px 408px;
+  background-position: left 125px bottom;
+}
 .about-inner {
   display: flex;
   flex-direction: column;
@@ -37,7 +43,18 @@
   border-radius: 5px;
 }
 
+@media (min-resolution: 192dpi) and (min-width: 320px) {
+  .about {
+    background-image: url("../assets/images/about/about-mobile-bg@2x.png");
+  }
+}
+
 @media only screen and (min-width: 768px) {
+  .about {
+    background-image: url("../assets/images/about/about-tablet-bg@1x.png");
+    background-size: 545px 484px;
+    background-position: left 399px bottom;
+  }
   .about-inner {
     gap: 40px;
   }
@@ -46,7 +63,16 @@
   }
 }
 
+@media (min-resolution: 192dpi) and (min-width: 768px) {
+  .about {
+    background-image: url("../assets/images/about/about-tablet-bg@2x.png");
+  }
+}
+
 @media only screen and (min-width: 1280px) {
+  .about {
+    background-position: left 895px bottom;
+  }
   .about-inner {
     flex-direction: row;
     gap: 0;

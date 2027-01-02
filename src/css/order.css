@@ -88,6 +88,12 @@
 }
 
 @media only screen and (min-width: 768px) {
+  .order {
+    background-image: url("../assets/images/order/order-bg@1x.png");
+    background-repeat: no-repeat;
+    background-size: 542px 484px;
+    background-position: left -222px bottom;
+  }
   .order-inner {
     display: flex;
     flex-direction: column;
@@ -152,7 +158,16 @@
   }
 }
 
+@media (min-resolution: 192dpi) and (min-width: 768px) {
+  .order {
+    background-image: url("../assets/images/order/order-bg@2x.png");
+  }
+}
+
 @media only screen and (min-width: 1280px) {
+  .order {
+    background-position: left -275px bottom 75px;
+  }
   .order-inner {
     flex-direction: row;
     gap: 50px;
@@ -185,6 +200,9 @@
 }
 
 @media only screen and (min-width: 1440px) {
+  .order {
+    background-position: left -180px bottom 75px;
+  }
   .order-swiper.swiper {
     width: 524px;
   }

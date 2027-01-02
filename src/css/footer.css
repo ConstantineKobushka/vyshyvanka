@@ -1,5 +1,9 @@
 .footer {
-  padding-top: 40px;
+  background-image: url("../assets/images/footer/footer-bg@1x.png");
+  background-repeat: no-repeat;
+  background-size: 452px 400px;
+  background-position: center bottom -200px;
+  padding: 40px 0 280px;
   border-top: 1px solid rgba(252, 249, 249, 0.1);
 }
 .container {
@@ -14,15 +18,22 @@
   margin-bottom: 40px;
 }
 .footer-menu-item {
+}
+.footer-menu-link {
   font-size: 14px;
   text-transform: uppercase;
 }
-.footer-menu-link {
-}
 .footer-title {
   font-size: 38px;
+  font-weight: 400;
   line-height: 123%;
   letter-spacing: -0.03em;
+}
+
+@media (min-resolution: 192dpi) and (min-width: 320px) {
+  .footer {
+    background-image: url("../assets/images/footer/footer-bg@2x.png");
+  }
 }
 
 @media only screen and (min-width: 375px) {
@@ -32,8 +43,13 @@
 }
 
 @media only screen and (min-width: 768px) {
+  .footer {
+    padding: 40px 0 40px;
+    background-position: left 594px bottom -10px;
+  }
   .footer-menu-list {
     margin-bottom: 80px;
+    gap: 25px;
   }
   .footer-menu-item:nth-child(2) {
     margin-left: 0;
@@ -42,12 +58,14 @@
   .footer-title {
     font-size: 54px;
     line-height: 119%;
-    letter-spacing: -0.03em;
     width: 521px;
   }
 }
 
 @media only screen and (min-width: 1280px) {
+  .footer {
+    background-position: left 1026px bottom -16px;
+  }
   .footer-menu-list {
     margin-bottom: 117px;
   }
@@ -61,6 +79,6 @@
   .footer-title {
     font-size: 64px;
     line-height: 116%;
-    width: 790px;
+    width: 725px;
   }
 }
