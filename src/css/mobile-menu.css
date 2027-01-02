@@ -1,0 +1,113 @@
+.mobile-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background-color: rgba(46, 47, 66, 0.4);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 300ms ease,
+    visibility 300ms ease;
+}
+
+.mobile-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    opacity 300ms ease,
+    visibility 0s;
+}
+
+.mobile-modal {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 274px;
+  height: 100%;
+  padding: 20px 20px 0;
+  color: #1c2225;
+  background-color: #ecd979;
+  background-image: url("../assets/images/mobile-menu/mobile-menu-bg@1x.png");
+  background-repeat: no-repeat;
+  background-size: 340px 301px;
+  background-position: center bottom -50px;
+  transform: translateX(100%);
+  transition: transform 300ms ease;
+}
+
+.mobile-backdrop.is-open .mobile-modal {
+  transform: translateX(0);
+}
+.mobile-modal-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 186px;
+}
+.mobile-address {
+}
+.mobile-address-link {
+  font-size: 12px;
+  line-height: 117%;
+  font-style: normal;
+  border: 1px solid rgba(28, 34, 37, 0.1);
+  border-radius: 15px;
+  padding: 12px 20px;
+  width: 158px;
+  min-height: 38px;
+  display: block;
+}
+.mobile-close-btn {
+  background-color: transparent;
+  border: none;
+}
+.mobile-close-svg {
+  stroke: #1c2225;
+}
+.mobile-menu {
+}
+.mobile-menu-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+.mobile-menu-item {
+}
+.mobile-menu-link {
+  font-size: 14px;
+  line-height: 129%;
+  text-transform: uppercase;
+}
+
+@media (min-resolution: 192dpi) and (min-width: 320px) {
+  .mobile-modal {
+    background-image: url("../assets/images/mobile-menu/mobile-menu-bg@2x.png");
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .mobile-modal {
+    width: 380px;
+    background-image: url("../assets/images/mobile-menu/tablet-menu-bg@1x.png");
+    background-size: 545px 484px;
+  }
+  .mobile-address-link {
+    font-size: 14px;
+    line-height: 143%;
+    padding: 14px 28px;
+    width: 193px;
+    min-height: 48px;
+  }
+  .mobile-menu-list {
+    gap: 25px;
+  }
+}
+
+@media (min-resolution: 192dpi) and (min-width: 320px) {
+  .mobile-modal {
+    background-image: url("../assets/images/mobile-menu/tablet-menu-bg@2x.png");
+  }
+}
